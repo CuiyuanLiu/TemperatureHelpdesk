@@ -1,0 +1,42 @@
+[
+  {
+    "maxCelsius": -20,
+    "title": "Arctic Ready",
+    "advice": "Go full winter: down parka, thermal base layer, gloves, and insulated boots."
+  },
+  {
+    "maxCelsius": -10,
+    "title": "Severe Cold",
+    "advice": "Choose a heavy coat, knit layers, thick socks, gloves, and a beanie."
+  },
+  {
+    "maxCelsius": 0,
+    "title": "Deep Winter",
+    "advice": "A wool coat or padded jacket with a sweater and scarf works best."
+  },
+  {
+    "maxCelsius": 10,
+    "title": "Cold but Manageable",
+    "advice": "Wear a coat or bomber over knitwear with long pants and closed shoes."
+  },
+  {
+    "maxCelsius": 20,
+    "title": "Light Layer Zone",
+    "advice": "A shirt with a light jacket, trench, or cardigan is enough."
+  },
+  {
+    "maxCelsius": 30,
+    "title": "Comfortably Warm",
+    "advice": "Keep it breathable: T-shirt, light shirt, or airy trousers."
+  },
+  {
+    "maxCelsius": 40,
+    "title": "Hot Weather Mode",
+    "advice": "Loose cotton or linen, lighter colors, and sun protection are the right call."
+  },
+  {
+    "maxCelsius": null,
+    "title": "Extreme Heat",
+    "advice": "Use ultra-light fabrics, minimal layers, and stay hydrated."
+  }
+]
