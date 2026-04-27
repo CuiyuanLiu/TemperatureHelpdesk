@@ -286,7 +286,6 @@ Check the following:
 If you deploy on Linux, confirm that the backend PM2 script path `/usr/bin/mvn` matches the real Maven 
 
 ## A suggestion for the .env configuration:
----
 ```bash
 VITE_BACKEND_BASE_URL=http://localhost:8080
 VITE_CONVERT_API_PATH=/api/v1/temperature-conversions
