@@ -283,4 +283,18 @@ Check the following:
 - `npm` is available in the server environment
 - The paths in `start-apps.json` are valid for your deployment machine
 
-If you deploy on Linux, confirm that the backend PM2 script path `/usr/bin/mvn` matches the real Maven executable path on your server.
+If you deploy on Linux, confirm that the backend PM2 script path `/usr/bin/mvn` matches the real Maven 
+
+## A suggestion for the .env configuration:
+---
+```bash
+VITE_BACKEND_BASE_URL=http://localhost:8080
+VITE_CONVERT_API_PATH=/api/v1/temperature-conversions
+VITE_WEATHER_SNAPSHOTS_API_PATH=/api/v1/weather-snapshots
+VITE_SNAPSHOT_USER_ID=u001
+VITE_MAPBOX_TOKEN=
+VITE_MAPBOX_GEOCODING_URL=https://api.mapbox.com/geocoding/v5/mapbox.places
+VITE_OPEN_METEO_URL=https://api.open-meteo.com/v1/forecast
+VITE_GATHER_IP_URL=https://api.ipify.org?format=json
+```
+##executable path on your server.
